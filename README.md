@@ -28,6 +28,10 @@ Below is also an exploded view of the whole device:
 
 Exact pinout can be found in the `Circuit` folder.
 
+## Firmware
+
+I didn't write the firmware myself, it was done using Copilot. I did however search for the libraries myself, the credit for the libraries are inside the `Firmware` folder in `CREDIT.md`. The code isn't tested yet, as I do not have the device yet. I will update the code when I have made the device.
+
 ## BOM
 
 | Item | Description | Amount | Already owned | Cost (€) | Cost (US$) | URL | Image |
