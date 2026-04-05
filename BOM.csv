@@ -1,0 +1,7 @@
+Name,Purpose,Quantity,Total Cost (USD),Link,Distributor
+"ESP32-CH340C","The main board of the device",1,5.29,"https://www.aliexpress.com/item/1005007527084643.html","AliExpress"
+"ST7735S SPI LCD","To display information on the device",1,3.28,"https://www.aliexpress.com/item/1005009712175802.html","AliExpress"
+"DHT20 Sensor","Temperature and humidity sensor",1,1.26,"https://www.aliexpress.com/item/1005005111854190.html","AliExpress"
+"JW01-CO2","CO2-sensor",1,2.64,"https://www.aliexpress.com/item/1005005721429406.html","AliExpress"
+"USB-cable","Transports power and signal to HX711",1,1.95,"https://nl.aliexpress.com/item/1005007850924869.html","AliExpress"
+"HX711","Allow ESP to use weight sensors",1,1.19,"https://www.aliexpress.com/item/1005011772084448.html","AliExpress"
