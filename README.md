@@ -26,6 +26,8 @@ Below is also an exploded view of the whole device:
 
 ![exploded-view](Images/ExplodedView.gif)
 
+Exact pinout can be found in the `Circuit` folder.
+
 ## BOM
 
 | Item | Description | Amount | Already owned | Cost (€) | Cost (US$) | URL | Image |
